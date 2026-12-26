@@ -1,0 +1,7 @@
+date,vendor,amount,gst_number,tax,buyer,terms,items
+2026-01-07,Café Montréal Supply,86.25,,,,,
+2026-01-13,Tool Barn,1130.00,123456789RT0001,130.00,Sam's Café,,Drill set
+2026-01-16,Print Plus,226.00,987654321RT0001,26.00,,,
+2026-01-19,Blue Door Bakery,18.40,,,,,
+2026-01-22,Lakeside Flowers,64.00,,,,,
+2026-01-25,Corner Market,12.75,,,,,
