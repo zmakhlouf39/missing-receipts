@@ -36,3 +36,15 @@ def match(payments, receipts):
                     free.remove(rec)
                     break
     return [(pay, found.get(i)) for i, pay in enumerate(payments)], free
+
+def gaps(rec):
+    return [field for minimum, fields in RULES if rec["amount"] >= minimum
+            for field in fields if not (rec.get(field) or "").strip()]
+
+
+def status(pay, rec):
+    if rec is None:
+        return "MISSING"
+    if gaps(rec):
+        return "INCOMPLETE"
+    return "OK" if pay["words"] & rec["words"] else "CHECK"
